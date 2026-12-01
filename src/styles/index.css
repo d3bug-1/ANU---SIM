@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --header-height: 4.25rem; /* 68px compact mobile header */
+  --scrollbar-compensation: 0px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --bg-obsidian: #06090f;
+  --bg-midnight: #0a101b;
+  --bg-graphite: #111827;
+  --surface-panel: rgba(11, 17, 29, 0.84);
+  --surface-elevated: rgba(17, 25, 40, 0.92);
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-accent: rgba(36, 104, 237, 0.48);
+  --anu-blue: #2468ed;
+  --anu-blue-soft: #5c94ff;
+  --text-primary: #eef2f7;
+  --text-secondary: #9aa7b8;
+  --text-muted: #64748b;
+
+  /* Official Curriculum Diagram category palette — desaturated dark-mode tones with AA contrast */
+  --cat-faculty: #c97f3b;
+  --cat-faculty-soft: rgba(201, 127, 59, 0.34);
+  --cat-faculty-bg: rgba(34, 21, 10, 0.72);
+  --cat-university: #4f9468;
+  --cat-university-soft: rgba(79, 148, 104, 0.36);
+  --cat-university-bg: rgba(11, 26, 17, 0.72);
+  --cat-mandatory: #2468ed;
+  --cat-mandatory-soft: rgba(59, 130, 246, 0.44);
+  --cat-mandatory-bg: rgba(12, 23, 46, 0.84);
+  --cat-elective: #7c97b8;
+  --cat-elective-soft: rgba(124, 151, 184, 0.32);
+  --cat-elective-bg: rgba(10, 17, 30, 0.74);
+  --cat-free: #cbd5e1;
+  --cat-free-soft: rgba(203, 213, 225, 0.36);
+  --cat-free-bg: rgba(17, 23, 34, 0.74);
+  --cat-math0-dashed: rgba(209, 96, 96, 0.82);
+}
+
+@media (min-width: 640px) {
+  :root {
+    --header-height: 4.75rem; /* 76px tablet header */
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --header-height: 5rem; /* 80px desktop header */
+  }
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-obsidian);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+    scrollbar-gutter: stable;
+  }
+
+  html::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  html::-webkit-scrollbar-track {
+    background: #06090f;
+  }
+
+  html::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.24);
+    border-radius: 9999px;
+  }
+
+  html::-webkit-scrollbar-thumb:hover {
+    background: rgba(92, 148, 255, 0.45);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: clip;
+    background:
+      radial-gradient(ellipse 80% 55% at 50% 0%, rgba(36, 104, 237, 0.09), transparent 70%),
+      radial-gradient(ellipse 65% 45% at 50% 100%, rgba(16, 30, 56, 0.32), transparent 75%),
+      linear-gradient(180deg, #06090f 0%, #080d16 55%, #06090f 100%);
+  }
+
+  ::selection {
+    background-color: rgba(36, 104, 237, 0.32);
+    color: #ffffff;
+  }
+}
+
+/* Subtle organic film grain overlay — barely perceptible depth */
+.noise-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.site-header {
+  height: var(--header-height);
+}
+
+.hero-viewport-height {
+  min-height: calc(100vh - var(--header-height));
+  min-height: calc(100svh - var(--header-height));
+  min-height: calc(100dvh - var(--header-height));
+}
+
+.overview-shell {
+  min-height: calc(100vh - var(--header-height));
+  min-height: calc(100svh - var(--header-height));
+  min-height: calc(100dvh - var(--header-height));
+}
+
+.overview-stage-padding {
+  padding-inline: var(--space-4);
+  padding-top: var(--space-8);
+  padding-bottom: 6rem;
+}
+
+@media (min-width: 640px) {
+  .overview-stage-padding {
+    padding-inline: var(--space-6);
+  }
+}
+
+@media (min-width: 768px) and (min-height: 661px) {
+  .overview-stage-padding {
+    padding-block: var(--space-6);
+  }
+}
+
+@media (min-width: 1024px) {
+  .overview-stage-padding {
+    padding-inline: calc(var(--space-8) + var(--space-12));
+  }
+}
+
+@media (min-width: 1280px) {
+  .overview-stage-padding {
+    padding-inline: 2.5rem;
+    padding-block: var(--space-8);
+  }
+}
+
+@media (min-width: 1536px) {
+  .overview-stage-padding {
+    padding-inline: var(--space-8);
+  }
+}
+
+@media (hover: hover) {
+  .hover-brighten:hover {
+    color: var(--text-primary);
+  }
+}
+
+.coin-stage-size {
+  height: clamp(148px, 38svh, 268px);
+  max-width: min(100%, 400px);
+}
+
+@media (min-width: 640px) {
+  .coin-stage-size {
+    height: clamp(156px, 41svh, 308px);
+  }
+}
+
+@media (min-width: 768px) {
+  .coin-stage-size {
+    height: clamp(164px, 42svh, 328px);
+  }
+}
+
+/* Custom sleek scrollbars for tree & panels — 8px matching html gutter so header aligns cleanly */
+.sleek-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.sleek-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.35);
+}
+
+.sleek-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.24);
+  border-radius: 9999px;
+}
+
+.sleek-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(92, 148, 255, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Official Diagram Canvas container-relative design tokens */
+.diagram-canvas-shell {
+  container-type: inline-size;
+  container-name: diagram-canvas;
+  --u: calc(100cqi / 1480);
+}
+
+.diagram-node-title {
+  font-size: clamp(10.5px, calc(10.5 * var(--u)), 11px);
+  line-height: 1.2;
+}
+
+.diagram-node-meta {
+  font-size: clamp(9px, calc(9 * var(--u)), 10px);
+  line-height: 1.15;
+}
+
+.diagram-wide-badge {
+  display: none;
+}
+
+.diagram-compact-stripe {
+  display: flex;
+}
+
+.diagram-compact-hours {
+  display: inline;
+}
+
+/* Wide rotated-badge variant engages once canvas width accommodates 17px badge + longest titles at >=10.5px */
+@container diagram-canvas (min-width: 1780px) {
+  .diagram-wide-badge {
+    display: flex;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+  }
+
+  .diagram-compact-stripe {
+    display: none;
+  }
+
+  .diagram-compact-hours {
+    display: none;
+  }
+}

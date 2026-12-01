@@ -1,0 +1,635 @@
+{
+  "program": {
+    "university": "Alexandria National University",
+    "name": "Software Industry & Multimedia",
+    "abbreviation": "SIM",
+    "description": "The Software Industry & Multimedia program (SIM) is designed to equip students with the skills needed to excel in the dynamic fields of software development and multimedia production. This program combines core computer science principles with specialized courses in multimedia computing, including 2D and 3D animation, audio and video production, and user interface design. Students will gain a strong foundation in programming, software engineering, and digital content creation, preparing them for careers in areas such as game development, web design, and multimedia software development.",
+    "listedCourses": 60,
+    "coreHours": 90,
+    "electiveHours": 42
+  },
+  "courses": [
+    {
+      "id": "4170101N",
+      "code": "4170101N",
+      "title": "Math (I)",
+      "creditHours": 2,
+      "type": "Core",
+      "category": "faculty",
+      "prerequisites": []
+    },
+    {
+      "id": "4170103N",
+      "code": "4170103N",
+      "title": "Introduction to Computing Technology",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "faculty",
+      "prerequisites": []
+    },
+    {
+      "id": "4170105N",
+      "code": "4170105N",
+      "title": "Physics (1)",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "faculty",
+      "prerequisites": []
+    },
+    {
+      "id": "4170108N",
+      "code": "4170108N",
+      "title": "Computer Programming",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "HUM-2-SIMN",
+      "code": "HUM-2-SIMN",
+      "title": "Public Health",
+      "creditHours": 2,
+      "type": "Elective",
+      "category": "university",
+      "prerequisites": []
+    },
+    {
+      "id": "HUM-3-SIMN",
+      "code": "HUM-3-SIMN",
+      "title": "English Language",
+      "creditHours": 2,
+      "type": "Elective",
+      "category": "university",
+      "prerequisites": []
+    },
+    {
+      "id": "4170102N",
+      "code": "4170102N",
+      "title": "Math (II)",
+      "creditHours": 2,
+      "type": "Core",
+      "category": "faculty",
+      "prerequisites": [
+        "4170101N"
+      ]
+    },
+    {
+      "id": "4170104N",
+      "code": "4170104N",
+      "title": "Mathematics for Computer Science",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "faculty",
+      "prerequisites": [
+        "4170103N"
+      ]
+    },
+    {
+      "id": "4170106N",
+      "code": "4170106N",
+      "title": "Physics (II)",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "faculty",
+      "prerequisites": [
+        "4170105N"
+      ]
+    },
+    {
+      "id": "4170203N",
+      "code": "4170203N",
+      "title": "Object Oriented Programming",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170108N"
+      ]
+    },
+    {
+      "id": "HUM-4-SIMN",
+      "code": "HUM-4-SIMN",
+      "title": "Arabic Language",
+      "creditHours": 2,
+      "type": "Elective",
+      "category": "university",
+      "prerequisites": []
+    },
+    {
+      "id": "HUM-5-SIMN",
+      "code": "HUM-5-SIMN",
+      "title": "History of Science",
+      "creditHours": 2,
+      "type": "Elective",
+      "category": "university",
+      "prerequisites": []
+    },
+    {
+      "id": "HUM-6-SIMN",
+      "code": "HUM-6-SIMN",
+      "title": "Self Management",
+      "creditHours": 2,
+      "type": "Elective",
+      "category": "university",
+      "prerequisites": []
+    },
+    {
+      "id": "4170107N",
+      "code": "4170107N",
+      "title": "Introduction to probability",
+      "creditHours": 2,
+      "type": "Core",
+      "category": "faculty",
+      "prerequisites": []
+    },
+    {
+      "id": "4170201N",
+      "code": "4170201N",
+      "title": "Math (III)",
+      "creditHours": 2,
+      "type": "Core",
+      "category": "faculty",
+      "prerequisites": [
+        "4170102N"
+      ]
+    },
+    {
+      "id": "4170204N",
+      "code": "4170204N",
+      "title": "Computational Tools for Data Science",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170108N"
+      ]
+    },
+    {
+      "id": "4170206N",
+      "code": "4170206N",
+      "title": "Data Structure",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170203N"
+      ]
+    },
+    {
+      "id": "4170207N",
+      "code": "4170207N",
+      "title": "Software Engineering Theory",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "4170208N",
+      "code": "4170208N",
+      "title": "Multimedia Systems",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170203N"
+      ]
+    },
+    {
+      "id": "4170205N",
+      "code": "4170205N",
+      "title": "Game Programming",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170203N"
+      ]
+    },
+    {
+      "id": "4170304N",
+      "code": "4170304N",
+      "title": "Software Requirements Analysis",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170207N"
+      ]
+    },
+    {
+      "id": "4170308N",
+      "code": "4170308N",
+      "title": "Human Computer Interaction",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170204N"
+      ]
+    },
+    {
+      "id": "4170403N",
+      "code": "4170403N",
+      "title": "Web Programming",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170203N"
+      ]
+    },
+    {
+      "id": "4170213N",
+      "code": "4170213N",
+      "title": "Computer Animation Techniques",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170205N"
+      ]
+    },
+    {
+      "id": "4170202N",
+      "code": "4170202N",
+      "title": "Math (IV)",
+      "creditHours": 2,
+      "type": "Core",
+      "category": "faculty",
+      "prerequisites": [
+        "4170201N"
+      ]
+    },
+    {
+      "id": "4170301N",
+      "code": "4170301N",
+      "title": "Linear Algebra",
+      "creditHours": 2,
+      "type": "Core",
+      "category": "faculty",
+      "prerequisites": []
+    },
+    {
+      "id": "4170303N",
+      "code": "4170303N",
+      "title": "Operating systems",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170206N"
+      ]
+    },
+    {
+      "id": "4170305N",
+      "code": "4170305N",
+      "title": "Database",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170204N"
+      ]
+    },
+    {
+      "id": "4170307N",
+      "code": "4170307N",
+      "title": "Design and Analysis of Algorithms",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170206N"
+      ]
+    },
+    {
+      "id": "4170212N",
+      "code": "4170212N",
+      "title": "Scientific & Technical Reporting",
+      "creditHours": 2,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": []
+    },
+    {
+      "id": "4170309N",
+      "code": "4170309N",
+      "title": "The User Interface Design",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170203N"
+      ]
+    },
+    {
+      "id": "4170312N",
+      "code": "4170312N",
+      "title": "Intelligent Systems",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170203N"
+      ]
+    },
+    {
+      "id": "4170302N",
+      "code": "4170302N",
+      "title": "Numerical Computation",
+      "creditHours": 2,
+      "type": "Core",
+      "category": "faculty",
+      "prerequisites": []
+    },
+    {
+      "id": "4170306N",
+      "code": "4170306N",
+      "title": "AI for Game",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170205N"
+      ]
+    },
+    {
+      "id": "4170401N",
+      "code": "4170401N",
+      "title": "Computer Graphics",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170208N"
+      ]
+    },
+    {
+      "id": "4170404N",
+      "code": "4170404N",
+      "title": "Mobile Application Development",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170303N"
+      ]
+    },
+    {
+      "id": "4170405N",
+      "code": "4170405N",
+      "title": "Advanced Methods for Multimedia",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170208N"
+      ]
+    },
+    {
+      "id": "4170210N",
+      "code": "4170210N",
+      "title": "Software Analysis and Verification",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170207N"
+      ]
+    },
+    {
+      "id": "4170211N",
+      "code": "4170211N",
+      "title": "Theory of Computation",
+      "creditHours": 2,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170104N"
+      ]
+    },
+    {
+      "id": "4170310N",
+      "code": "4170310N",
+      "title": "Computational Complexity",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170307N"
+      ]
+    },
+    {
+      "id": "4170311N",
+      "code": "4170311N",
+      "title": "Graphic Programming",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170208N"
+      ]
+    },
+    {
+      "id": "4170313N",
+      "code": "4170313N",
+      "title": "Statistical Software",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": []
+    },
+    {
+      "id": "4170315N",
+      "code": "4170315N",
+      "title": "Web Software Engineering",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170207N"
+      ]
+    },
+    {
+      "id": "4170402N",
+      "code": "4170402N",
+      "title": "Game Design & Modeling",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170306N"
+      ]
+    },
+    {
+      "id": "4170409N",
+      "code": "4170409N",
+      "title": "Project I",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": []
+    },
+    {
+      "id": "4170410N",
+      "code": "4170410N",
+      "title": "Project II",
+      "creditHours": 3,
+      "type": "Core",
+      "category": "program-mandatory",
+      "prerequisites": [
+        "4170409N"
+      ]
+    },
+    {
+      "id": "4170214N",
+      "code": "4170214N",
+      "title": "Sound Engineering",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": []
+    },
+    {
+      "id": "4170316N",
+      "code": "4170316N",
+      "title": "System Simulation and Modeling",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170303N"
+      ]
+    },
+    {
+      "id": "4170317N",
+      "code": "4170317N",
+      "title": "Graphs and Networks",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": []
+    },
+    {
+      "id": "4170320N",
+      "code": "4170320N",
+      "title": "Project Management",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170206N"
+      ]
+    },
+    {
+      "id": "4170321N",
+      "code": "4170321N",
+      "title": "E-Learning Techniques",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170303N"
+      ]
+    },
+    {
+      "id": "4170407N",
+      "code": "4170407N",
+      "title": "Cloud Software Development",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170303N"
+      ]
+    },
+    {
+      "id": "4170408N",
+      "code": "4170408N",
+      "title": "Information Retrieval",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170206N"
+      ]
+    },
+    {
+      "id": "4170413N",
+      "code": "4170413N",
+      "title": "Performance Modeling",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170307N"
+      ]
+    },
+    {
+      "id": "4170318N",
+      "code": "4170318N",
+      "title": "Information Systems Security",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": []
+    },
+    {
+      "id": "4170319N",
+      "code": "4170319N",
+      "title": "Data Mining",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170206N"
+      ]
+    },
+    {
+      "id": "4170406N",
+      "code": "4170406N",
+      "title": "Management of Risk and Quality",
+      "creditHours": 2,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170206N"
+      ]
+    },
+    {
+      "id": "4170411N",
+      "code": "4170411N",
+      "title": "E-Business Technologies",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170206N"
+      ]
+    },
+    {
+      "id": "4170412N",
+      "code": "4170412N",
+      "title": "Large-Scale Database Systems",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170305N"
+      ]
+    },
+    {
+      "id": "4170414N",
+      "code": "4170414N",
+      "title": "Cyber Policy- Law and Cyber Crime Investigation",
+      "creditHours": 3,
+      "type": "Elective",
+      "category": "program-elective",
+      "prerequisites": [
+        "4170308N"
+      ]
+    }
+  ]
+}
