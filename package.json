@@ -1,7 +1,7 @@
 {
   "name": "anu-sim-curriculum",
   "version": "1.0.0",
-  "description": "Alexandria National University — Software Industry & Multimedia (SIM) 3D Curriculum Experience",
+  "description": "Alexandria National University — Software Industry & Multimedia (SIM)",
   "private": true,
   "type": "module",
   "scripts": {
