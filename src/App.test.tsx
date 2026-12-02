@@ -86,7 +86,7 @@ describe('App branding, Overview navigation, coin affordance, Footer, and state 
     expect(footer).not.toBeNull()
     expect(footer?.textContent).toContain('Alexandria National University')
     expect(footer?.textContent).toContain('Software Industry & Multimedia (SIM)')
-    expect(footer?.textContent).toContain('Designed & developed by Mohamed')
+    expect(footer?.textContent).toContain('Designed & developed by Mohamed Nady')
     expect(footer?.textContent).not.toContain('Back to top')
     expect(footer?.textContent).not.toContain('60 Listed Courses')
 
@@ -96,7 +96,7 @@ describe('App branding, Overview navigation, coin affordance, Footer, and state 
     expect(footer?.querySelectorAll('[aria-label$="social links"] a').length).toBe(0)
     const portfolioAnchor = footer?.querySelector('a[href="https://0xd3bug.me/"]')
     expect(portfolioAnchor).not.toBeNull()
-    expect(portfolioAnchor?.textContent).toBe('Mohamed')
+    expect(portfolioAnchor?.textContent).toBe('Mohamed Nady')
     expect(portfolioAnchor?.getAttribute('target')).toBe('_blank')
     expect(portfolioAnchor?.getAttribute('rel')).toBe('noopener noreferrer')
   })

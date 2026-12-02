@@ -24,7 +24,7 @@ export interface AuthorCreditConfig {
 export const SOCIAL_PLACEHOLDER = 'TODO_ADD_URL'
 
 export const AUTHOR_CREDIT: AuthorCreditConfig = {
-  name: 'Mohamed',
+  name: 'Mohamed Nady',
   portfolioUrl: 'https://0xd3bug.me/',
 }
 

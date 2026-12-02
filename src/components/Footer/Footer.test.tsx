@@ -26,7 +26,7 @@ describe('Footer social links rendering', () => {
   it('renders university and developer groups with divider and safe external links when URLs are configured', async () => {
     vi.doMock('../../data/socials', () => ({
       SOCIAL_PLACEHOLDER: 'TODO_ADD_URL',
-      AUTHOR_CREDIT: { name: 'Mohamed', portfolioUrl: 'https://0xd3bug.me/' },
+      AUTHOR_CREDIT: { name: 'Mohamed Nady', portfolioUrl: 'https://0xd3bug.me/' },
       getValidHttpsUrl: (url?: string | null) =>
         typeof url === 'string' && /^https:\/\//i.test(url.trim()) ? url.trim() : null,
       isConfiguredSocialUrl: (url: string) => /^https?:\/\//i.test(url),
@@ -76,11 +76,11 @@ describe('Footer social links rendering', () => {
 
     const portfolioLink = container.querySelector('a[href="https://0xd3bug.me/"]')
     expect(portfolioLink).not.toBeNull()
-    expect(portfolioLink?.textContent).toBe('Mohamed')
+    expect(portfolioLink?.textContent).toBe('Mohamed Nady')
     expect(portfolioLink?.getAttribute('target')).toBe('_blank')
     expect(portfolioLink?.getAttribute('rel')).toBe('noopener noreferrer')
     expect(portfolioLink?.getAttribute('aria-label')).toBe(
-      'Mohamed, portfolio (opens in a new tab)'
+      'Mohamed Nady, portfolio (opens in a new tab)'
     )
 
     expect(
@@ -89,7 +89,7 @@ describe('Footer social links rendering', () => {
     expect(
       container.querySelector('[aria-label="Developer social links"]')
     ).not.toBeNull()
-    expect(container.textContent).toContain('Designed & developed by Mohamed')
+    expect(container.textContent).toContain('Designed & developed by Mohamed Nady')
     expect(container.textContent).not.toContain('Back to top')
     expect(container.textContent).not.toContain('60 Listed Courses')
   })
@@ -98,7 +98,7 @@ describe('Footer social links rendering', () => {
     vi.resetModules()
     vi.doMock('../../data/socials', () => ({
       SOCIAL_PLACEHOLDER: 'TODO_ADD_URL',
-      AUTHOR_CREDIT: { name: 'Mohamed', portfolioUrl: undefined },
+      AUTHOR_CREDIT: { name: 'Mohamed Nady', portfolioUrl: undefined },
       getValidHttpsUrl: () => null,
       isConfiguredSocialUrl: (url: string) => /^https?:\/\//i.test(url),
       SOCIAL_LINKS: [
@@ -129,7 +129,7 @@ describe('Footer social links rendering', () => {
     expect(container.querySelectorAll('footer span[aria-hidden="true"]')).toHaveLength(1)
     // Missing portfolioUrl renders plain name cleanly without an anchor
     expect(container.querySelector('p a')).toBeNull()
-    expect(container.textContent).toContain('Designed & developed by Mohamed')
+    expect(container.textContent).toContain('Designed & developed by Mohamed Nady')
   })
 
   it('validates portfolio URL safely with getValidHttpsUrl and omits link on invalid or non-https URLs', async () => {
@@ -147,7 +147,7 @@ describe('Footer social links rendering', () => {
     vi.resetModules()
     vi.doMock('../../data/socials', () => ({
       SOCIAL_PLACEHOLDER: 'TODO_ADD_URL',
-      AUTHOR_CREDIT: { name: 'Mohamed', portfolioUrl: 'http://insecure.invalid' },
+      AUTHOR_CREDIT: { name: 'Mohamed Nady', portfolioUrl: 'http://insecure.invalid' },
       getValidHttpsUrl: actualSocials.getValidHttpsUrl,
       isConfiguredSocialUrl: actualSocials.isConfiguredSocialUrl,
       SOCIAL_LINKS: [],
@@ -161,6 +161,6 @@ describe('Footer social links rendering', () => {
     })
 
     expect(container.querySelector('footer a')).toBeNull()
-    expect(container.textContent).toContain('Designed & developed by Mohamed')
+    expect(container.textContent).toContain('Designed & developed by Mohamed Nady')
   })
 })
